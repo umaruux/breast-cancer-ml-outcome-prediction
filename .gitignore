@@ -1,0 +1,33 @@
+# Python/Jupyter generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+~$*
+~WRL*.tmp
+*.tmp
+
+# Coursework/private or institution-provided files
+(2025)*.docx
+*Coursework*Dataset.csv
+*Coursework*Setting*.docx
+*briefing*.pptx
+*Tutorial*.docx
+*Handouts*.pdf
+*Module Proforma*.pdf
+notes.docx
+
+# Keep generated report files private by default
+*.docx
+*.pdf
+*.pptx
+
+# Optional local exports
+exports/
+screenshots/
